@@ -1044,11 +1044,11 @@ run the following command to initialize the function:
 
 `youtube()`  
 `{`  
-`	echo "Good Morning."`  
+	`echo "Good Morning."`  
 `}`  
 `byebye()`  
 `{`  
-`	cal`  
+	`cal`  
 `}`  
 
 use following command to release the function:  
