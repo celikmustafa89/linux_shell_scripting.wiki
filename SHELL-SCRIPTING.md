@@ -1,4 +1,3 @@
-# SHELL SCRIPTING #
 1.  Shell Scripting Tutorial-1  : **Introduction**  
 2.  Shell Scripting Tutorial-2  : **Shell, Kernel, Terminal & More**  
 3.  Shell Scripting Tutorial-3  : **View System Date, Calender**  
